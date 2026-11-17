@@ -23,3 +23,5 @@ the local `shared/ue3` sources.
 
 Build and full verifier: `uv run --frozen python tools/verify.py`. It runs the real synthetic JIT
 test on the host architecture.
+
+- Per-operation cost metering is missing and needs building: Lucent `lucent::perf` scopes (`OperationMeter`) reporting the run-end lines of the re-harness `perf-units` skill.
