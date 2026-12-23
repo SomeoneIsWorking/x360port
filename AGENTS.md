@@ -19,7 +19,7 @@ translation unit constructing Xenia objects must match Xenia's `_GLIBCXX_DEBUG` 
 
 Keep title policy out. Exact Gears addresses and bindings belong to Gears. Reusable UE3 contracts
 belong to `shared/x360ue3` only after a real contract is consumed by Gears. Epic's Unreal Engine 3
-source is off limits and never read.
+code never reaches a public repository.
 
 Build and full verifier: `uv run --frozen python tools/verify.py`. It runs the real synthetic JIT
 test on the host architecture.
