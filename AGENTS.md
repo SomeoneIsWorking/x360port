@@ -18,8 +18,8 @@ boundary must not expose Xenia types or libstdc++ ABI choices. On GNU libstdc++ 
 translation unit constructing Xenia objects must match Xenia's `_GLIBCXX_DEBUG` container ABI.
 
 Keep title policy out. Exact Gears addresses and bindings belong to Gears. Reusable UE3 contracts
-belong to `shared/x360ue3` only after a real contract is consumed by Gears; never copy or depend on
-the local `shared/ue3` sources.
+belong to `shared/x360ue3` only after a real contract is consumed by Gears. Epic's Unreal Engine 3
+source is off limits and never read.
 
 Build and full verifier: `uv run --frozen python tools/verify.py`. It runs the real synthetic JIT
 test on the host architecture.
